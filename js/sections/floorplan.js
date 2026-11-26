@@ -100,20 +100,23 @@ if (typeof window.openLeadModal !== "function") {
     }
     .nx-mp-tabs {
       display: inline-flex;
-      padding: 6px;
+      max-width: 100%;
+      padding: 5px;
       border-radius: 9999px;
       background: #f3f4f6;
       border: 1px solid #e5e7eb;
       box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
     }
     .nx-mp-tab {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 24px;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
       border-radius: 9999px;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
+      white-space: nowrap;
       border: none;
       background: transparent;
       color: #495057;
@@ -122,12 +125,13 @@ if (typeof window.openLeadModal !== "function") {
       font-family: 'Poppins', sans-serif;
     }
     @media (min-width: 640px) {
-      .nx-mp-tab { padding: 10px 32px; font-size: 14.5px; }
+      .nx-mp-tabs { padding: 6px; }
+      .nx-mp-tab { gap: 8px; padding: 10px 32px; font-size: 14.5px; }
     }
     .nx-mp-tab:hover { color: #111111; }
     .nx-mp-tab.active {
       background: var(--theme-primary, #f5b800);
-      color: #111111;
+      color: var(--theme-btn-text, #111111);
       box-shadow: 0 6px 20px rgba(245, 184, 0, 0.4);
     }
 

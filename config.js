@@ -37,7 +37,8 @@ window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 // ===============================================================
 // 4. Logo Image
 // ===============================================================
-window.LOGO_IMAGE = "images/logo/logo.png";
+window.LOGO_IMAGE = "images/logo/logo1.webp";
+window.PARTNER_LOGO_IMAGE = "images/logo/logo2.webp";
 
 // ===============================================================
 // 5. Calling & WhatsApp Details
@@ -357,11 +358,17 @@ window.applyProjectConfig = function () {
     });
   }
 
-  // Update Logo across UI (Header, Lead Modal)
+  // Update Logo across UI (Header, Lead Modal, Privacy Policy)
   if (window.LOGO_IMAGE) {
-    const logoEls = document.querySelectorAll(".header-logo, .header-wrap img, #leadModal .logo img");
+    const logoEls = document.querySelectorAll(".header-logo, .header-wrap img, #leadModal .logo img, .pp-nav-logo");
     logoEls.forEach((img) => {
       img.src = window.LOGO_IMAGE;
+    });
+  }
+  if (window.PARTNER_LOGO_IMAGE) {
+    const partnerLogoEls = document.querySelectorAll(".partner-logo, .pp-partner-logo");
+    partnerLogoEls.forEach((img) => {
+      img.src = window.PARTNER_LOGO_IMAGE;
     });
   }
 

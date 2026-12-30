@@ -18,7 +18,7 @@ body.pp-body {
   margin: 0;
   background-color: #ffffff;
   color: var(--pp-text);
-  font-family: 'Open Sans', sans-serif;
+  font-family: var(--font-sans, 'Open Sans', sans-serif);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -64,11 +64,27 @@ body.pp-body {
 .pp-nav-logo-link {
   display: flex;
   align-items: center;
+  gap: 12px;
   text-decoration: none;
 }
 
 .pp-nav-logo {
-  height: clamp(38px, 6vw, 54px);
+  height: clamp(40px, 6vw, 54px);
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.pp-nav-logo-divider {
+  width: 1px;
+  height: clamp(32px, 4.6vw, 42px);
+  background-color: #cbd5e1;
+  flex-shrink: 0;
+  display: block;
+}
+
+.pp-partner-logo {
+  height: clamp(30px, 4.4vw, 40px);
   width: auto;
   object-fit: contain;
   display: block;
@@ -83,7 +99,7 @@ body.pp-body {
   border: 2px solid var(--pp-dark);
   border-radius: 9999px;
   padding: 8px 16px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -106,6 +122,15 @@ body.pp-body {
   border-color: var(--pp-gold);
   color: #111111;
   transform: translateY(-2px);
+}
+
+@media (max-width: 639px) {
+  .pp-nav-inner {
+    justify-content: center;
+  }
+  .pp-back-btn {
+    display: none;
+  }
 }
 
 .pp-nav-spacer {
@@ -153,7 +178,7 @@ body.pp-body {
   color: #ffffff;
   font-weight: 700;
   font-size: clamp(32px, 5vw, 52px);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
   letter-spacing: 1px;
   margin: 0 0 16px;
   line-height: 1.15;
@@ -166,7 +191,7 @@ body.pp-body {
   gap: 8px;
   color: rgba(255, 255, 255, 0.8);
   font-size: 14px;
-  font-family: 'Open Sans', sans-serif;
+  font-family: var(--font-sans, 'Open Sans', sans-serif);
 }
 
 .pp-breadcrumb a {
@@ -209,7 +234,7 @@ body.pp-body {
   font-size: 14px;
   line-height: 1.8;
   color: #444444;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
 }
 
 @media (min-width: 640px) {
@@ -241,7 +266,7 @@ body.pp-body {
   font-size: 18px;
   font-weight: 700;
   color: var(--pp-text);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
 }
 
 @media (min-width: 640px) {
@@ -280,7 +305,7 @@ body.pp-body {
   font-size: 14px;
   line-height: 1.8;
   color: #555555;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
 }
 
 @media (min-width: 640px) {
@@ -297,7 +322,7 @@ body.pp-body {
   font-size: 14px;
   line-height: 1.8;
   color: #777777;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
   font-style: italic;
   margin: 16px 0 0;
 }
@@ -314,7 +339,7 @@ body.pp-body {
   gap: 8px;
   font-size: 15px;
   color: #555555;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
   line-height: 1.8;
   margin-bottom: 8px;
 }
@@ -331,7 +356,7 @@ body.pp-body {
   gap: 8px;
   font-size: 14px;
   color: #666666;
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
   line-height: 1.8;
   margin-bottom: 4px;
 }
@@ -405,7 +430,7 @@ body.pp-body {
   font-size: 15px;
   font-weight: 600;
   color: var(--pp-text);
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-jost, 'Montserrat', sans-serif);
 }
 
 .pp-call-btn {
@@ -439,7 +464,7 @@ body.pp-body {
   margin: 0;
   font-size: 13px;
   color: #888888;
-  font-family: 'Open Sans', sans-serif;
+  font-family: var(--font-sans, 'Open Sans', sans-serif);
 }
 
 .pp-footer a {

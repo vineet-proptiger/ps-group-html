@@ -414,8 +414,6 @@ function RSLeadSubmit(form, event) {
       utm_term: payloadData.utm_term || '',
       utm_content: payloadData.utm_content || '',
       gclid: payloadData.gclid || '',
-      gbraid: payloadData.gbraid || '',
-      wbraid: payloadData.wbraid || '',
       campaign_name: payloadData.campaign_name || '',
       sub_source: payloadData.sub_source || '',
       landing_page: cleanLandingPage,
@@ -468,8 +466,6 @@ function RSLeadSubmit(form, event) {
       utm_term: payloadData.utm_term || '',
       utm_content: payloadData.utm_content || '',
       gclid: payloadData.gclid || '',
-      gbraid: payloadData.gbraid || '',
-      wbraid: payloadData.wbraid || '',
       query: payloadData.comments || 'Please arrange a callback',
       device: payloadData.device || (window.innerWidth < 768 ? 'mobile' : 'desktop'),
       userIP: finalIp,
@@ -591,23 +587,14 @@ function RSLeadSubmit(form, event) {
           document.cookie = `${counterCookieName}=${encodedRecord}; max-age=${remainingSeconds}; path=/; SameSite=Lax`;
         }
 
-        window.dataLayer = window.dataLayer || [];
-
-        const [firstName, ...last] = name.value.trim().split(" ");
-        const lastName = last.join(" ");
-        const rawDigits = phone.value.trim().replace(/\D/g, "");
-        const formattedPhone = rawDigits ? (rawDigits.startsWith("91") && rawDigits.length === 12 ? `+${rawDigits}` : `+91${rawDigits.slice(-10)}`) : "";
-
-        window.dataLayer.push({
-          event: "lead_submit_success",
-          form_name: form.querySelector('[name="form_name"]')?.value || "",
-          user_data: {
-            email: (email && email.value) ? email.value.trim() : "",
-            phone: formattedPhone,
-            first_name: firstName || "",
-            last_name: lastName || "",
-          },
-        });
+        if (typeof window.pushLeadConversion === "function") {
+          window.pushLeadConversion({
+            name: name.value,
+            email: email ? email.value : "",
+            phone: phone.value,
+            formName: form.querySelector('[name="form_name"]')?.value || "",
+          });
+        }
 
         showThankYouScreen(form);
       } else {

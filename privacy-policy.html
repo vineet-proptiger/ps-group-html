@@ -12,10 +12,22 @@
   <meta http-equiv="Expires" content="0" />
 
   <script src="config.js?v=5.2"></script>
-  <script src="metaData.js?v=1.1"></script>
+  <script src="dataLayer.js?v=1.0"></script>
 
-  <title>Privacy Policy | Luxury Residences</title>
-  <meta name="description" content="Privacy Policy" />
+  <title>Privacy Policy | Aroha by PS Group</title>
+  <meta name="description" content="Privacy Policy for Aroha by PS Group Kolkata." />
+  <meta name="keywords" content="Aroha by PS Group, Aroha Newtown, PS Group Kolkata, Luxury 3 & 4 BHK Flats in New Town Kolkata" />
+  <link rel="canonical" href="https://psgroupprojectsnewtown.com/privacy-policy.html" />
+  <meta property="og:title" content="Privacy Policy | Aroha by PS Group" />
+  <meta property="og:description" content="Privacy Policy for Aroha by PS Group Kolkata." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://psgroupprojectsnewtown.com/privacy-policy.html" />
+  <meta property="og:image" content="https://psgroupprojectsnewtown.com/images/hero/banner1.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy | Aroha by PS Group" />
+  <meta name="twitter:description" content="Privacy Policy for Aroha by PS Group Kolkata." />
+  <meta name="twitter:url" content="https://psgroupprojectsnewtown.com/privacy-policy.html" />
+  <meta name="twitter:image" content="https://psgroupprojectsnewtown.com/images/hero/banner1.webp" />
   <link rel="icon" type="image/png" href="images/favicon/favicon.png">
   <link rel="shortcut icon" href="images/favicon/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon/favicon.png">
@@ -32,7 +44,9 @@
     <div class="pp-nav-accent"></div>
     <div class="pp-nav-inner">
       <a href="index.html" class="pp-nav-logo-link">
-        <img src="images/logo/logo.png" alt="Logo" class="pp-nav-logo header-logo">
+        <img src="images/logo/logo1.webp" alt="Aroha by PS Group" class="pp-nav-logo header-logo">
+        <span class="pp-nav-logo-divider" aria-hidden="true"></span>
+        <img src="images/logo/logo2.webp" alt="PropTiger Aurum" class="pp-partner-logo partner-logo">
       </a>
       <a href="index.html" class="pp-back-btn">
         &larr; BACK TO HOME
@@ -240,6 +254,11 @@
       if (window.LOGO_IMAGE) {
         document.querySelectorAll(".pp-nav-logo").forEach(function (img) {
           img.src = window.LOGO_IMAGE;
+        });
+      }
+      if (window.PARTNER_LOGO_IMAGE) {
+        document.querySelectorAll(".pp-partner-logo").forEach(function (img) {
+          img.src = window.PARTNER_LOGO_IMAGE;
         });
       }
 

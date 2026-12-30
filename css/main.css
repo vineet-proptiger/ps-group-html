@@ -24,34 +24,69 @@
   --font-sans: 'Open Sans', sans-serif;
   --font-nephilm: 'Nephilm', serif;
 
-  /* Accent Palette (Signature Golden Yellow & Contrast Black) */
-  --color-gold: var(--theme-primary, #f5b800);
-  --color-gold-light: var(--theme-hover-text, #fed215);
-  --color-gold-dark: var(--theme-primary-dark, var(--theme-primary, #d49500));
-  --color-gold-bg: #fff9e6;
+  /* Master Theme Colors (Manual override yahan se ya config.js se karein) */
+  --theme-primary: #f5ac00;
+  --theme-primary-dark: #d49500;
+  --theme-hover: #111111;
+  --theme-btn-text: #111111;
+  --theme-hover-text: #fed215;
+  --theme-main-heading: #111111;
+  --theme-sub-heading: #6c757d;
+  --theme-heading: #222222;
+  --theme-text: #444444;
+  --theme-accent-soft: #fff9e6;
+  --theme-border-accent: rgba(245, 184, 0, 0.38);
+  --theme-status-success: #059669;
 
-  /* Primary */
-  --color-primary: var(--theme-primary, #f5b800);
-  --color-primary-light: var(--theme-hover-text, #fed215);
-  --color-primary-dark: var(--theme-primary-dark, var(--theme-primary, #d49500));
+  /* Legacy Alias Variables (Backward Compatible) */
+  --color-gold: var(--theme-primary);
+  --color-gold-light: var(--theme-hover-text);
+  --color-gold-dark: var(--theme-primary-dark);
+  --color-gold-bg: var(--theme-accent-soft);
+  --color-primary: var(--theme-primary);
+  --color-primary-light: var(--theme-hover-text);
+  --color-primary-dark: var(--theme-primary-dark);
+  --color-brand: var(--theme-heading);
+  --color-brand-hover: var(--theme-hover);
+  --color-heading-brown: var(--theme-main-heading);
+  --gold: var(--theme-primary);
+  --green: var(--theme-primary);
+  --brand-purple: var(--theme-primary);
+  --birla-blue: var(--theme-primary);
+  --blue: var(--theme-heading);
 
-  /* Dark backgrounds */
+  /* Neutral Surfaces & Borders */
+  --color-white: #ffffff;
+  --color-black: #000000;
   --color-dark: #212529;
   --color-dark-mid: #343a40;
-
-  /* Backgrounds */
   --color-bg: #EBE9E4;
   --color-bg-light: #EBE9E4;
   --color-bg-muted: #e2e0db;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f9fafb;
+  --color-section-alt: #fafafa;
+  --color-border: #e5e7eb;
+  --color-border-light: #f3f4f6;
+  --color-border-input: #d1d5db;
 
   /* Text */
-  --color-text: #212529;
+  --color-text: var(--theme-text);
   --color-text-mid: #495057;
-  --color-text-light: #6c757d;
+  --color-text-light: var(--theme-sub-heading);
 
-  /* UI */
+  /* Footer */
+  --footer-bg: #0a0a0a;
+  --footer-text: #ffffff;
+  --footer-muted: #a1a1aa;
+  --footer-label: #a3a3a3;
+  --footer-disclaimer: #737373;
+
+  /* Border Radii */
   --btn-radius: 4px;
-  --btn-radius-pill: 4px;
+  --btn-radius-pill: 50px;
+  --card-radius: 20px;
+  --input-radius: 10px;
 
   /* Shadows */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);

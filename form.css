@@ -3,7 +3,7 @@
     border-radius: 5px !important;
     background: #ffffff;
     /*box-shadow: 0 54px 5px rgba(11, 45, 82, .25);*/
-    /* border-top: 6px solid #c9a24d; */
+    /* border-top: 6px solid var(--theme-primary, #c9a24d); */
     max-width: 450px;
 }
 .input-p {
@@ -14,7 +14,7 @@
 .rs-lead-form .form-label{
   font-weight:600;
   font-size:13px;
-  color:#0b2d52; /* Adani blue */
+  color:var(--theme-heading, #0b2d52); /* Adani blue */
 }
 .border {
     border-bottom: 1px solid #ccc !important;
@@ -37,7 +37,7 @@
 .rs-lead-form .form-control:focus,
 .rs-lead-form .form-select:focus {
   border: none !important;
-  border-bottom: 1px solid #c9a24d !important;
+  border-bottom: 1px solid var(--theme-primary, #c9a24d) !important;
   border-radius: 0 !important;
   box-shadow: 0 2px 0 0 rgba(201, 162, 77, 0.25);
 }
@@ -73,8 +73,8 @@
 }
 
 .rs-lead-form .form-check-input:checked{
-  background-color:#0b2d52;
-  border-color:#0b2d52;
+  background-color:var(--theme-heading, #0b2d52);
+  border-color:var(--theme-heading, #0b2d52);
 }
 
 
